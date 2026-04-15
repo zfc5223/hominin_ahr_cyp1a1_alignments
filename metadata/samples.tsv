@@ -1,0 +1,7 @@
+sample chr7_vcf chr15_vcf
+Altai AltaiNeandertal.hg19.chr7.vcf.gz AltaiNeandertal.hg19.chr15.vcf.gz
+Vindija33.19 Vindija33.19.hg19.chr7.vcf.gz Vindija33.19.hg19.chr15.vcf.gz
+Chagyrskaya8 Chagyrskaya8.hg19.chr7.vcf.gz Chagyrskaya8.hg19.chr15.vcf.gz
+Denisova3 Denisova3.hg19.chr7.vcf.gz Denisova3.hg19.chr15.vcf.gz
+Denisova25 Denisova25.hg19.chr7.vcf.gz Denisova25.hg19.chr15.vcf.gz
+UstIshim UstIshim.hg19.chr7.vcf.gz UstIshim.hg19.chr15.vcf.gz

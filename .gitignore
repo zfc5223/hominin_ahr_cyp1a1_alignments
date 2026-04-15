@@ -1,0 +1,11 @@
+VCFs/
+results/
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.fa
+*.fasta
+*.fai
+*.pep.fa
+*.aln.fa
+*.log
